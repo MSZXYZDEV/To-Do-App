@@ -1,0 +1,14 @@
+for new users use first 
+
+cd 'ToDo App'
+cd backend
+python -m venv venv
+venv/Scripts/activate
+pip install -r requirements.txt
+
+
+and for frontend
+cd 'ToDo App'
+cd frontend 
+npm i 
+npm run start 

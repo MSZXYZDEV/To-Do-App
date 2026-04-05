@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+    <!-- <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' http://localhost:5000; script-src 'self'"
+    /> -->
+    <!-- <meta
+      http-equiv="X-Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' http://localhost:5000; script-src 'self'"
+    /> -->
+    <title>To Do App electron + flask + mongołDiBi</title>
+    <link rel="stylesheet" href="style/main.css">
+  </head>
+  <body>
+    <form action="http://localhost:5000/submit" method="POST" id="task" class="formTask">
+        <input type="text" id="name" name="name" placeholder="Wpisz zadanie do wykonania">
+        <input type="datetime-local" id="datetime" placeholder="Wpisz date do kiedy ma zostać wykonany dany task oraz godzine."></br>
+        <span id="priorityTask">
+          <p>Priorytet<p></br>
+          <label>Wysoki</label>
+          <input type="radio" name="taskPriorityType" id="hard" value="Hard" class="hardPriorityType">
+          <label>Średni</label>
+          <input type="radio" name="taskPriorityType" id="medium" value="medium" class="mediumPriorityType">
+          <label>Mały</label>
+          <input type="radio" name="taskPriorityType" id="small" value="small" class="smallPriorityType">
+        </span></br>
+        <span id="specialTagTasks">
+          <p>Do jakiej grupy ma należyć task: </p>
+          <label for="">Praca</label>
+          <input type="radio" name="specialTaskGroup" id ="job" value="job">
+          <label>Studia</label>
+          <input type="radio" name="specialTaskGroup" id="study" value="study"> </br>
+        </span>
+        <button type="submit" class="submitBtn">Wyslij</button>
+    </form>
+    <form action="http://localhost:5000/search" method="POST" id="taskSearch" class="SearchTask">
+      <input type="text" id="search" placeholder="Wyszukaj dane zadanie">
+    </form>
+    <div>
+      <button>Filtry</button>
+      <button>Pokaz zbliżające się konca zadania</button>
+      <button>Widok w kalendarzu</button>
+    </div>
+    <ul id="result" id="tasks" class="resultTasks"></ul>
+    
+    <div id="calendary">
+      <button id="calendaryOpen">Otwórz kalendarz</button>
+    </div>
+    <script src="api/serverloaddata.js"></script>
+    <script src="api/createTask.js"></script>
+    <script src="api/deleteTask.js"></script>
+    <script src="scripts/calendar.js"></script>
+  </body>
+</html>

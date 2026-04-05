@@ -1,0 +1,51 @@
+[
+    {
+        "task": "Zrobić możliwość nadania priorytetu danemu taskowi.",
+        "timetoend": "2026-01-19T23:30",
+        "uid": "a449620b-0c77-422b-84e0-5591b8254c3b"
+    },
+    {
+        "task": "Zrobić stylistyke frontendowa ",
+        "timetoend": "2026-01-23T23:58",
+        "uid": "c9f0b3c1-b482-41b4-8f95-a1a482e1e42a"
+    },
+    {
+        "task": "Połączyć apkę z bazą danych.",
+        "timetoend": "2026-01-31T23:59",
+        "uid": "7e326b75-df05-43b9-9662-756240be520e"
+    },
+    {
+        "task": "Możliwość sortowania zadań",
+        "timetoend": "2026-02-04T23:31",
+        "uid": "affceb30-ce50-4be2-be2b-8597cf8871c8"
+    },
+    {
+        "task": "Utworzenie notyfikacji systemowych, które informują, że czas danego tasku zbliża się ku koncowi. ",
+        "timetoend": "2026-02-05T23:32",
+        "uid": "e7509170-11d2-4796-ae30-950cb2787f5a"
+    },
+    {
+        "task": "Możliwość dodania uwag do tasku, możliwość przeniesienia tasków do ,,archiwum''",
+        "timetoend": "2026-02-28T23:33",
+        "uid": "06aa3177-cb36-4c57-bb28-f0272a7ec662"
+    },
+    {
+        "task": "Testowy task bo coś mi sie usunelo ",
+        "timetoend": "2026-03-04T15:39",
+        "uid": "af21a19e-ad89-4de6-a84b-d28aa6035207",
+        "priorityType": "hard",
+        "specialGroup": "study"
+    },
+    {
+        "task": "testowy task z specjalna grupa ",
+        "timetoend": "2026-03-04T17:37",
+        "uid": "a63d9c12-0f1a-422c-a0c3-1d42f28b8117",
+        "priorityType": "medium",
+        "specialGroup": "job"
+    },
+    {
+        "task": "Dodanie kalendarza, który pokazuje taski",
+        "timetoend": "2026-03-05T23:35",
+        "uid": "0d6e502a-8c60-47e2-b0f0-3e15285eab5a"
+    }
+]
