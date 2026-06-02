@@ -1,0 +1,27 @@
+{
+  "name": "todoapp",
+  "version": "1.0.0",
+  "description": "ToDo app using electron.js and python ",
+  "homepage": "https://github.com/MSZXYZDEV/To-Do-App#readme",
+  "bugs": {
+    "url": "https://github.com/MSZXYZDEV/To-Do-App/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MSZXYZDEV/To-Do-App.git"
+  },
+  "license": "MIT",
+  "author": "Maksymilian Szypa",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7"
+  },
+  "dependencies": {
+    "electron-builder": "^23.0.6"
+  }
+}
