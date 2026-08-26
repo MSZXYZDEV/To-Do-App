@@ -7,7 +7,7 @@ delete_bp = Blueprint('delete', __name__)
 def delete(id):
     conn = db.connect()
     cursor = conn.cursor()
-
+    
     cursor.execute("DELETE FROM tasks WHERE id = ?", (id,))
 
     conn.commit()
@@ -16,5 +16,5 @@ def delete(id):
     return jsonify({"status": "ok",
                     "message": "Task został usunięty", 
                     "id": id
-                    })
+                    }), 200
 

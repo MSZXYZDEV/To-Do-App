@@ -14,10 +14,12 @@ def get_tasks():
     for row in rows:
         tasks.append({
             "id": row[0],
-            "task": row[1],
-            "timetoend": row[2],
-            "priorityType": row[3],
-            "specialGroup": row[4],
+            "descriptionTask": row[1],
+            "nameTask": row[2],
+            "status": row[3],
+            "timetoend": row[4],
+            "priorityType": row[5],
+            "typeOfTask": row[6],
         })
     conn.close()
         

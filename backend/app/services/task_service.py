@@ -7,15 +7,13 @@ class TaskService:
         cursor = conn.cursor()
         
 
-        if task.name == '': 
+        if task.nameTask == '': 
             print('nie wprowadzono taska')
         else:
             cursor.execute("""
-                        INSERT INTO tasks (task, timetoend, priorityType, specialGroup)
-                        VALUES (?, ?, ?, ?)
-                        """, (task.name, task.timetoend, task.priorityType, task.specialGroup))
-        
-
+                        INSERT INTO tasks (nameTask, descriptionTask, statusType, timetoend, priorityType, typeOfTask, createtime, estimate_time, difficulty_user)
+                        VALUES (?, ?, ?, substr(replace(replace(?, 'T', ' '), 'Z', ' '), 1, 19), ?, ?, substr(replace(replace(?, 'T', ' '), 'Z', ' '), 1, 19), ?, ?)
+                        """, (task.nameTask, task.descriptionTask, task.statusType, task.timetoend, task.priorityType, task.typeOfTask, task.createtime, task.estimate_time, task.difficulty_user))
         
         conn.commit()
         task_id = cursor.lastrowid
@@ -23,5 +21,5 @@ class TaskService:
         return jsonify({
             "status": "ok",
             "id": task_id,
-            "message": f"{task.name}, {task.priorityType}, {task.specialGroup},{task.timetoend}"
-        })
+            "message": f"{task.nameTask}, {task.descriptionTask}, {task.statusType}, {task.priorityType}, {task.typeOfTask},{task.timetoend}, {task.createtime}, {task.difficulty_user}"
+        }) 

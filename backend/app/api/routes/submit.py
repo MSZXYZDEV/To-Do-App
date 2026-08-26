@@ -1,26 +1,35 @@
 from flask import Blueprint, request
-# from app.database import db
 from app.services.task_service import TaskService
 
 submit_bp = Blueprint('submit', __name__)
 class Task:
-    def __init__(self, name, timetoend, priorityType, specialGroup):         
-        self.name = name
+    def __init__(self, nameTask, descriptionTask, statusType, timetoend, priorityType, typeOfTask, createtime, estimate_time, difficulty_user):         
+        self.nameTask = nameTask
+        self.descriptionTask = descriptionTask
+        self.statusType = statusType
         self.timetoend = timetoend
         self.priorityType = priorityType
-        self.specialGroup = specialGroup
+        self.typeOfTask = typeOfTask
+        self.createtime = createtime
+        self.estimate_time = estimate_time
+        self.difficulty_user = difficulty_user
 
 @submit_bp.route('/submit', methods=["POST"])
 def add_task_endpoint():
     data = request.get_json()
 
     task = Task (
-        data.get('name'),
+        data.get('nameTask'),
+        data.get('descriptionTask'),
+        data.get('statusType'),
         data.get('datetime'),
-        data.get('priorityType').upper(),
-        data.get('specialGroup'),
+        data.get('priorityType'),
+        data.get('typeOfTask'),
+        data.get('createtime'),
+        data.get('estimate_time'),
+        data.get('difficulty_user'),
     )
 
     result = TaskService.add_task(task)
-    return result
+    return result, 201
 

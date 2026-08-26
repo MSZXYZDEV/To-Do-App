@@ -3,10 +3,10 @@ export function initCreateCalenderUi (e) {
     const calendaryOpen = document.getElementById('calendaryOpen')
 
     let year = 2026 //default date
-    yearDays = []
+    let yearDays = []
     
-    if(!calendar) return;
-    if(!calendaryOpen) return;
+    // if(!calendar) return;
+    // if(!calendaryOpen) return;
 
     function createCalenderUi () {
         let monthList = {
@@ -25,6 +25,7 @@ export function initCreateCalenderUi (e) {
         }
         calendar.innerHTML = '';
 
+        changeYear();
         for(let month = 0; month < yearDays.length; month++) {
             const monthObj = yearDays[month];
             const calendarMonth = document.createElement('p');
@@ -67,8 +68,8 @@ export function initCreateCalenderUi (e) {
         calendar.prepend(closeCalendary)
 
 
-        nextYear = document.getElementById('btnNextYear');
-        prevYear = document.getElementById('btnPrevYear');
+        let nextYear = document.getElementById('btnNextYear');
+        let prevYear = document.getElementById('btnPrevYear');
     
         changeYearNext.addEventListener('click', () => {
             year += 1;
@@ -94,16 +95,16 @@ export function initCreateCalenderUi (e) {
         createBtnOpen.id = 'calendaryOpen';
         calendar.prepend(createBtnOpen);
         
-        }) //nie działa naprawić coś. 
+        }) 
     }
 
 
     function createYearDays(year) {
-        yearDays = []
+        let yearDays = []
         for (let i = 0; i < 12; i++) {
             let month = i;
             let firstDayMonth = new Date(year, month, 1).getDay();
-            days = new Date(year, month + 1, 0).getDate()
+            let days = new Date(year, month + 1, 0).getDate()
             yearDays.push({
                 month: i, 
                 days: days,
@@ -113,7 +114,7 @@ export function initCreateCalenderUi (e) {
     }
 
     function calendarClose() {
-
+        
     }
 
 

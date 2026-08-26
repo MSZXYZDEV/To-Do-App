@@ -11,7 +11,12 @@ export function initDeleteTask(loadTasks) {
         
         const id = btn.dataset.id;
         if(!id) return;
+        
+        const action = btn.dataset.action;
 
+        if (action !== 'delete') return;
+
+        if(action === 'delete') {
         try {
             const res = await fetch(`http://localhost:5000/api/delete/${id}`, {
                 method: 'DELETE'
@@ -24,6 +29,6 @@ export function initDeleteTask(loadTasks) {
             }
         } catch (err) {
             console.log(err)
-        }
+        }}
     }
 )};
