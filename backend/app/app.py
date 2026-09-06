@@ -9,6 +9,7 @@ from app.api.routes.sessionTask import startSession_bp
 from app.api.routes.sessionTask import stopSession_bp
 from app.api.routes.dificulty import setDificulty_bp
 from app.api.routes.endtask import endTask_bp 
+from app.api.routes.upcomingDeadline import deadline_bp
 
 # from app.api.routes.submit import tasks
 
@@ -25,6 +26,7 @@ app.register_blueprint(startSession_bp, url_prefix='/api')
 app.register_blueprint(stopSession_bp, url_prefix='/api')
 app.register_blueprint(setDificulty_bp, url_prefix='/api')
 app.register_blueprint(endTask_bp, url_prefix='/api')
+app.register_blueprint(deadline_bp, url_prefix='/api')
 # app.register_blueprint(tasks, url_prefix='/api')
 
 create_table()

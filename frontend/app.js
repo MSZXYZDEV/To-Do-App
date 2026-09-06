@@ -14,6 +14,8 @@ import { dashboard } from './scripts/dashboard.js';
 console.log('dashboard is load ok')
 import {finishtask} from './scripts/endtask.js';
 console.log('finishtask is load ok')
+import {upcomingTime} from './scripts/upcomingTime.js';
+console.log('upcomingTime is load ok')
 // import './api/completeTask.js';
 // console.log('completetask ok')
 // import './api/searchTask.js';
@@ -30,5 +32,6 @@ window.addEventListener("DOMContentLoaded", () => {
     session();
     doneTasks();
     dashboard();
-    finishtask()
+    finishtask();
+    upcomingTime();
 });

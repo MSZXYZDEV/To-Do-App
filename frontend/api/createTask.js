@@ -43,6 +43,10 @@ export function initCreateTask() {
     let estimateTimeHours = Number(document.getElementById('estimateTimeHours').value) || 0; //input type number
     let estimateTimeMinutes = Number(document.getElementById('estimateTimeMinutes').value) || 0; //input type number
     
+    if (estimateTimeHours > 24) {
+        console.log('Nie można dodać') 
+    }
+
     let estimate_time = (estimateTimeHours * 3600) + (estimateTimeMinutes * 60);
 
     

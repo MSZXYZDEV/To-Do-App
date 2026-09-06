@@ -14,7 +14,7 @@ def delete(id):
     conn.close()
 
     return jsonify({"status": "ok",
-                    "message": "Task został usunięty", 
+                    "message": "Zadanie zostało usunięte", 
                     "id": id
                     }), 200
 
